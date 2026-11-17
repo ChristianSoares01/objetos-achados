@@ -1,4 +1,4 @@
-package com.example.objetosachados.dto;
+package com.example.objetosachados.record;
 
 import com.example.objetosachados.model.Situacao;
 

@@ -1,7 +1,7 @@
 package com.example.objetosachados.service;
 
-import com.example.objetosachados.dto.ObjetoAchadoRequest;
-import com.example.objetosachados.dto.ObjetoAchadoResponse;
+import com.example.objetosachados.record.ObjetoAchadoRequest;
+import com.example.objetosachados.record.ObjetoAchadoResponse;
 import com.example.objetosachados.exception.ObjetoNaoEncontradoException;
 import com.example.objetosachados.model.ObjetoAchado;
 import com.example.objetosachados.repository.ObjetoAchadoRepository;

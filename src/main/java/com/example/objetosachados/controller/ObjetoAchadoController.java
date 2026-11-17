@@ -1,7 +1,7 @@
 package com.example.objetosachados.controller;
 
-import com.example.objetosachados.dto.ObjetoAchadoRequest;
-import com.example.objetosachados.dto.ObjetoAchadoResponse;
+import com.example.objetosachados.record.ObjetoAchadoRequest;
+import com.example.objetosachados.record.ObjetoAchadoResponse;
 import com.example.objetosachados.service.ObjetoAchadoService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
